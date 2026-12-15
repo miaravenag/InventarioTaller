@@ -105,5 +105,5 @@ Prueba de interfaz (requiere emulador): carpeta `(androidTest)`.
 | ![APK firmado](docs/apk-firmado.png) | ![jks](docs/jks.png) |
 
 ## Planificación y control de versiones
-- Tablero Trello: _pegar aquí el enlace del tablero_
+- Tablero Trello: https://trello.com/b/0FjpVUso/inventario-taller-gesti%C3%B3n-m%C3%B3vil
 - Repositorio: https://github.com/miaravenag/InventarioTaller
